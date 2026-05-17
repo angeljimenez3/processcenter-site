@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" role="img" aria-label="The Processing Center">
+  <rect width="60" height="60" rx="10" fill="#002DB3"/>
+  <text x="30" y="42" font-family="Instrument Serif, Georgia, serif" font-size="34" fill="#fff" text-anchor="middle" letter-spacing="-1">TPC</text>
+  <text x="76" y="28" font-family="Instrument Serif, Georgia, serif" font-size="22" fill="#0F172A" letter-spacing="-0.5">The Processing Center</text>
+  <text x="76" y="48" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="600" fill="#94A3B8" letter-spacing="2.6">EST. 1995 · LOAN PROCESSING SPECIALISTS</text>
+</svg>
